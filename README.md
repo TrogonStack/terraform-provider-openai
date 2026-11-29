@@ -43,7 +43,3 @@ To rotate the key, replace the service account:
 ```bash
 terraform apply -replace="openai_project_service_account.example"
 ```
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the development setup, test workflow, and release process.
